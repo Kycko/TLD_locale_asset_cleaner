@@ -7,7 +7,7 @@ Install `UnityPy` module only if you need unpack (export Unity asset) function. 
 # Export asset
 1. Edit `unpack.py` to change the `langs` variable (set the list of needed languages)
 2. Find localization file, must be `.../SteamLibrary/steamapps/common/TheLongDark/tld_Data/StreamingAssets/Bundles/Linux/ui/localization` (change `Linux` to `Windows` if you're using it)
-3. Run `python unpack.py localization`
+3. Run `./unpack.py PATH_TO_LOCALIZATION_FILE`
 
 # Translate json to csv
-- Run `python translate.py English.json` (change to your language file)
+- Run `./translate.py English.json` (change to your language file)
